@@ -1,0 +1,7 @@
+Expense Report
+====================
+Total Expense: 700000.0
+Average Expense: 700000.0
+
+Category-wise Expenses:
+Electric Car: 700000.0
